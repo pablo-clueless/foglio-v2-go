@@ -23,4 +23,4 @@ go.work
 # Environment configuration
 tmp
 node_modules
-config.bat
+.env
